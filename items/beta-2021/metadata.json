@@ -1,0 +1,13 @@
+{
+  "key": "beta-2021",
+  "type": "journalArticle",
+  "title": "Beta Paper",
+  "creators": [],
+  "date": "2021",
+  "publication": "Test",
+  "tags": [
+    "sync"
+  ],
+  "notes": "notes.md",
+  "pdf": null
+}
