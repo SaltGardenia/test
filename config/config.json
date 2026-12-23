@@ -1,0 +1,25 @@
+{
+  "workspace_id": "ws-sync-b",
+  "library_root": null,
+  "overview_columns": [],
+  "agent": {
+    "providers": [],
+    "active_provider": null,
+    "active_model": null,
+    "zcode_import_done": true,
+    "max_steps": 40,
+    "allowed_roots": [],
+    "mcp_servers": [],
+    "schedules": []
+  },
+  "sync": {
+    "enabled": true,
+    "repository": "https://github.com/SaltGardenia/test.git",
+    "interval_minutes": 15
+  },
+  "ui": {
+    "font_family": "IBM Plex Sans",
+    "font_size": 15.0,
+    "line_height": 1.7
+  }
+}
