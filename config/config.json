@@ -1,0 +1,45 @@
+{
+  "library_root": null,
+  "workspace_id": "ws-18f3d8a5f4efe208-e43c-1",
+  "overview_columns": [],
+  "agent": {
+    "providers": [
+      {
+        "id": "23a13de5-08cd-47cb-aabb-5f4a204c55d9",
+        "name": "wb",
+        "base_url": "http://127.0.0.1:7863/v1",
+        "models": [
+          "deepseek-v4.1-flash",
+          "hy4flash-free"
+        ],
+        "enabled": true
+      },
+      {
+        "id": "2a3bd7d0-be97-4df8-bba3-f166368b5904",
+        "name": "marvis",
+        "base_url": "http://127.0.0.1:4605/v1",
+        "models": [
+          "deepseek-v4-1-flash-261017"
+        ],
+        "enabled": true
+      }
+    ],
+    "active_provider": "2a3bd7d0-be97-4df8-bba3-f166368b5904",
+    "active_model": "deepseek-v4-1-flash-261017",
+    "zcode_import_done": true,
+    "max_steps": 40,
+    "allowed_roots": [],
+    "mcp_servers": [],
+    "schedules": []
+  },
+  "sync": {
+    "enabled": true,
+    "repository": "https://github.com/SaltGardenia/test.git",
+    "interval_minutes": 15
+  },
+  "ui": {
+    "font_family": "IBM Plex Sans",
+    "font_size": 15.0,
+    "line_height": 1.7
+  }
+}
